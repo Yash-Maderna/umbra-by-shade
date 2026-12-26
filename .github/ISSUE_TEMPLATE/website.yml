@@ -1,0 +1,34 @@
+name: A website shows ads or looks broken
+description: Tell us which website, and what is wrong.
+body:
+  - type: markdown
+    attributes:
+      value: Reports are public. Please leave out names, passwords and private addresses, also in pictures.
+  - type: input
+    id: website
+    attributes:
+      label: Which website?
+      placeholder: example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What is wrong?
+      options:
+        - It shows an ad
+        - It looks broken or does not work
+        - It asks me to turn off my ad blocker
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: What did you do, and does it work with Umbra switched off for this website?
+  - type: input
+    id: version
+    attributes:
+      label: Version of Umbra
+      placeholder: "0.2.0"
